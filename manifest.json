@@ -1,0 +1,38 @@
+{
+  "$schema": "./schema.json",
+  "id": "json-formatter",
+  "name": "JSON 格式化工具",
+  "version": "1.0.0",
+  "author": "Naimo Tools",
+  "icon": "./ico.png",
+  "description": "强大的 JSON 格式化、验证、压缩工具",
+  "category": "efficient_office",
+  "enabled": true,
+  "main": "./index.html",
+  "preload": "./preload.js",
+  "feature": [
+    {
+      "path": "json-format",
+      "name": "JSON 格式化",
+      "icon": "./ico.png",
+      "description": "格式化、验证、压缩 JSON 数据",
+      "type": "text",
+      "weight": 100,
+      "lifecycleType": "reuse",
+      "singleton": true,
+      "anonymousSearchFields": [
+        "json",
+        "JSON",
+        "格式化",
+        "美化",
+        "压缩",
+        "验证",
+        "format",
+        "formatter",
+        "beautify",
+        "minify",
+        "validate"
+      ]
+    }
+  ]
+}

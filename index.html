@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JSON 格式化工具</title>
+</head>
+
+<body class="w-full h-screen select-none overflow-hidden">
+  <div id="app" class="w-full h-full">
+    <!-- 主内容区 -->
+    <div class="content-wrapper">
+      <!-- 输入区 -->
+      <div id="leftPanel" class="editor-panel">
+        <div class="panel-header">
+          <span class="panel-title">📝 输入</span>
+          <span id="inputStats" class="panel-stats">0 字符</span>
+        </div>
+        <textarea id="inputJson" class="editor-textarea"
+          placeholder="在此粘贴或输入 JSON 数据...&#x0a;&#x0a;示例：&#x0a;{&quot;name&quot;: &quot;张三&quot;, &quot;age&quot;: 25}"></textarea>
+      </div>
+
+      <!-- 可拖拽分隔线 -->
+      <div id="resizer" class="resizer">
+        <div class="resizer-handle"></div>
+      </div>
+
+      <!-- 输出区 -->
+      <div id="rightPanel" class="editor-panel">
+        <div class="panel-header">
+          <span class="panel-title">📄 结果</span>
+          <span id="outputStats" class="panel-stats">0 字符</span>
+        </div>
+        <textarea id="outputJson" class="editor-textarea" placeholder="格式化结果将显示在这里..." readonly></textarea>
+      </div>
+    </div>
+
+    <!-- 底部状态栏 -->
+    <div class="status-bar">
+      <div class="status-left">
+        <div class="status-actions">
+          <select id="indentSelect" class="status-select" title="选择缩进">
+            <option value="2">2 空格</option>
+            <option value="4" selected>4 空格</option>
+            <option value="tab">Tab</option>
+          </select>
+          <button id="formatBtn" class="status-btn status-btn-primary" title="格式化 (Ctrl+F)">✨ 格式化</button>
+          <button id="minifyBtn" class="status-btn status-btn-secondary" title="压缩 (Ctrl+M)">🔥 压缩</button>
+          <button id="validateBtn" class="status-btn status-btn-info" title="验证 (Ctrl+Shift+V)">✅ 验证</button>
+          <button id="clearBtn" class="status-btn status-btn-danger" title="清空 (Ctrl+L)">🗑️ 清空</button>
+          <button id="copyBtn" class="status-btn status-btn-success" title="复制 (Ctrl+C)">📋 复制</button>
+        </div>
+      </div>
+      <div class="status-shortcuts">
+        <span class="shortcut-hint">Ctrl+F 格式化</span>
+        <span class="shortcut-hint">Ctrl+M 压缩</span>
+        <span class="shortcut-hint">Ctrl+Shift+V 验证</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TypeScript 入口文件 -->
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
